@@ -1078,3 +1078,11 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libEGL_adreno_so \
     vendor_lib64_libGLESv2_adreno_so \
     vendor_lib64_libq3dtools_adreno_so
+
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/apollo/proprietary/vendor/lib64/libonebinary.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libonebinary.so \
+    vendor/xiaomi/apollo/proprietary/vendor/etc/media_codecs_kona.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_kona.xml \
+    vendor/xiaomi/apollo/proprietary/vendor/etc/media_codecs_kona_vendor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_kona_vendor.xml
+
+
+
